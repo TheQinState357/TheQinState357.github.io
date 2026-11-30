@@ -17,10 +17,11 @@ For a production preview, run `npm run build` and serve the generated
 - Paper list and homepage selections: content/publications.bib
 - Dated updates: content/news.toml
 - Committee roles and CV: content/leadership.toml and content/cv.md
+- Legacy Experience content: content/experience.toml
 - Profile photograph: public/portrait.webp
 
-The December 2026 election announcement is included in this edition. Publish
-it after the election if the site will otherwise go live before the event.
+Keep committee roles, dates and responsibilities consistent across the profile,
+biography, CV, leadership, experience and news files.
 
 ## Publish
 
