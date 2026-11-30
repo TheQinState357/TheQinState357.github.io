@@ -1,10 +1,21 @@
 type = "card"
 title = "Experience"
-description = "Courses I have taught or assisted with."
+description = "University leadership and student representation."
 
 [[items]]
-title = "School of Computer Science Higer Degree by Research Student Committee, The University of Sydney"
-subtitle = "Deputy Chair"
-date = "2025-2026"
-content = "Description of the course and responsibilities."
-tags = ["Undergraduate", "CS"]
+title = "Deputy Chair"
+subtitle = "School of Computer Science HDR Student Representative Committee, The University of Sydney"
+date = "2027 term"
+content = "Continuing in this role with a focus on external engagement, including organising joint activities and developing collaborations with other faculties, universities, and industry partners."
+
+[[items]]
+title = "Deputy Chair"
+subtitle = "School of Computer Science HDR Student Representative Committee, The University of Sydney"
+date = "Jan – Dec 2026"
+content = "Represented research students at School Research Committee meetings and helped organise welcome events, coffee catch-ups and sessions on preparing for progress reviews."
+
+[[items]]
+title = "Student Representative"
+subtitle = "Faculty of Engineering, The University of Sydney"
+date = "2026"
+content = "Represented research students at Faculty Research Education Committee meetings."
