@@ -1,8 +1,8 @@
 [site]
 title = "Jinrong Fu"
-description = "Jinrong Fu is a PhD student at the University of Sydney researching crowdsourced IoT energy services. He is a Faculty of Engineering student representative and the 2027 Chair of the School of Computer Science HDR Student Representative Committee."
+description = "Jinrong Fu is a PhD student at the University of Sydney researching crowdsourced IoT energy services. He serves as Deputy Chair of the School of Computer Science HDR Student Representative Committee and as a Student Representative for the Faculty of Engineering."
 favicon = "/favicon.svg"
-last_updated = "November 22, 2026"
+last_updated = "November 30, 2026"
 
 [author]
 name = "Jinrong Fu"
@@ -10,7 +10,7 @@ title = "PhD student"
 institution = """
 The University of Sydney
 Faculty of Engineering Student Representative
-2027 Chair of HDR Student Representative Committee"""
+Deputy Chair of HDR Student Representative Committee"""
 avatar = "/portrait.webp"
 
 [social]
@@ -64,4 +64,3 @@ title = "CV"
 type = "page"
 target = "cv"
 href = "/cv/"
-
